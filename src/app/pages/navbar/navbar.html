@@ -1,0 +1,57 @@
+<nav class="navbar navbar-expand-lg bg-body-tertiary" data-bs-theme="dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Navbar</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a
+              class="nav-link active"
+              [routerLink]="['/hero']"
+              [routerLinkActive]="'active'"
+              [routerLinkActiveOptions]="{ exact: true }"
+              ariaCurrentWhenActive="page">
+                {{ 'NAVBAR.NAVBAR_1' | translate }}
+            </a>
+          </li>
+          <li class="nav-item">
+            <a
+              class="nav-link active"
+              [routerLink]="['/villain']"
+              [routerLinkActive]="'active'"
+              [routerLinkActiveOptions]="{ exact: true }"
+              ariaCurrentWhenActive="page">
+                {{ 'NAVBAR.NAVBAR_2' | translate }}
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="d-flex gap-5">
+        <ul class="navbar-nav me-5 mb-2 mb-lg-0">
+          <li class="nav-item mr-5">
+            <div class="dropdown">
+              <button class="btn btn-secondary dropdown-toggle" type="button" id="languageDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+                {{ getLanguageName(languageService.languageSignal()) }}
+              </button>
+              <ul class="dropdown-menu dropdown-menu-dark" aria-labelledby="languageDropdown">
+                @for (language of ['es', 'qu']; track language) {
+                  <li>
+                    <a
+                      class="dropdown-item"
+                      (click)="toggleLanguage(language)"
+                      [ngClass]="{'active': languageService.languageSignal() === language}"
+                      >
+                        {{ getLanguageName(language) }}
+                    </a>
+                  </li>
+                }
+              </ul>
+            </div>
+          </li>
+        </ul>
+      </div>
+  </div>
+</nav>
