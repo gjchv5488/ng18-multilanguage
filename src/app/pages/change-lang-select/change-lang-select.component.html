@@ -1,0 +1,13 @@
+<!-- <mat-form-field appearance="outline"> -->
+  <mat-select
+    #selectLang
+    [value]="languageService.languageSignal()"
+    (selectionChange)="toggleLanguage(selectLang.value)"
+  >
+    @for (language of supportedLanguages; track language) {
+      <mat-option [value]="language">
+        {{ getLanguageName(language) }}
+      </mat-option>
+    }
+  </mat-select>
+<!-- </mat-form-field> -->

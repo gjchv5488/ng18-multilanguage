@@ -1,4 +1,4 @@
-<nav class="navbar navbar-expand-lg bg-body-tertiary" data-bs-theme="dark">
+<nav class="navbar navbar-expand-lg bg-body-tertiary" data-bs-theme="light">
   <div class="container-fluid">
     <a class="navbar-brand" href="#">Navbar</a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
@@ -29,7 +29,7 @@
         </ul>
       </div>
 
-      <div class="d-flex gap-5">
+      <!-- <div class="d-flex gap-5">
         <ul class="navbar-nav me-5 mb-2 mb-lg-0">
           <li class="nav-item mr-5">
             <div class="dropdown">
@@ -37,7 +37,7 @@
                 {{ getLanguageName(languageService.languageSignal()) }}
               </button>
               <ul class="dropdown-menu dropdown-menu-dark" aria-labelledby="languageDropdown">
-                @for (language of ['es', 'qu']; track language) {
+                @for (language of supportedLanguages; track language) {
                   <li>
                     <a
                       class="dropdown-item"
@@ -52,6 +52,9 @@
             </div>
           </li>
         </ul>
-      </div>
+      </div> -->
+    <div>
+      <app-change-lang-select></app-change-lang-select>
+    </div>
   </div>
 </nav>

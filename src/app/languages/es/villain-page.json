@@ -1,0 +1,14 @@
+{
+  "APPLY": "Aplicar",
+  "GOTO_PAGE_VILLAIN": "Ver Villanos",
+  "GOTO_HERO_DETAIL": "Ver Supoerpoderes",
+  "PRINCIPAL": {
+    "VILLAIN_PAGE": {
+      "TITLE": "Hola Villano",
+      "FORM_TEXT1": "Nombre",
+      "FORM_TEXT2": "Edad",
+      "FORM_TEXT3": "Información completa",
+      "FORM_TEXT4": "Nombre Capitalizado"
+    }
+  }
+}

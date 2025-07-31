@@ -1,15 +1,11 @@
 {
-  "NAVBAR": {
-    "NAVBAR_1": "Heroes",
-    "NAVBAR_2": "Villanos"
-  },
   "APPLY": "Aplicar",
   "GOTO_PAGE_HERO": "Ver Heroe",
   "GOTO_PAGE_VILLAIN": "Ver Villanos",
   "GOTO_HERO_DETAIL": "Ver Supoerpoderes",
   "PRINCIPAL": {
     "HERO_PAGE": {
-      "TITLE": "Hola, bienvenido",
+      "TITLE": "Hola Heroe",
       "FORM_TEXT1": "Nombre",
       "FORM_TEXT2": "Edad",
       "FORM_TEXT3": "Información completa",
@@ -21,13 +17,6 @@
     "HERO_DETAIL": {
       "TITLE": "Superpoderes",
       "CONTENT": "Este es el detalle de los superpoderes."
-    },
-    "VILLAIN_PAGE": {
-      "TITLE": "Hola, bienvenido",
-      "FORM_TEXT1": "Nombre",
-      "FORM_TEXT2": "Edad",
-      "FORM_TEXT3": "Información completa",
-      "FORM_TEXT4": "Nombre Capitalizado"
     }
   }
 }
